@@ -51,7 +51,7 @@ public class AppsMetadata {
   public static final String MICROBIOME_PROJECT = "MicrobiomeDB";
   public static final String VECTORBASE_PROJECT = "VectorBase";
   public static final List<String> NON_VB_GENOMICS_PROJECTS = List.of(
-    "AmoebaDB", "CryptoDB", "FungiDB", "GiardiaDB", "HostDB",
+    "AmoebaDB", "CryptoDB", "FungiDB", "GiardiaDB", "HostDB","HelminthDB",
     "MicrosporidiaDB", "PiroplasmaDB", "PlasmoDB", "ToxoDB",
     "TrichDB", "TriTrypDB", "UniDB");
   public static final List<String> MBIO_PLUS_GENOMICS_PROJECTS = new ListBuilder<String>()
